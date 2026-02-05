@@ -1,5 +1,5 @@
 [project]
-name = "unifi-mcp-server"
+name = "iflow-mcp_enuno-unifi-mcp-server"
 version = "0.2.1"
 description = "A Model Context Protocol (MCP) server for UniFi Network API"
 authors = [
